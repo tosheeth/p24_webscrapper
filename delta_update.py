@@ -131,9 +131,9 @@ def main():
 
     print(
         "Delta update complete:",
-        f"new={stats[new]}",
-        f"changed={stats[changed]}",
-        f"unchanged={stats[unchanged]}",
+        f"new={stats['new']}",
+        f"changed={stats['changed']}",
+        f"unchanged={stats['unchanged']}",
         f"inactive_marked={inactive}",
         f"export={export_path}",
         sep=" ",
