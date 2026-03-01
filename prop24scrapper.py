@@ -24,7 +24,7 @@ data = {
 
 df = ''
 
-page = uReq(url)
+page = uReq(urlCurr)
 html = page.read()
 pageSoup = soup(html, "html.parser")
 props = pageSoup.findAll('div',{'class':className})
@@ -47,7 +47,7 @@ for i in lastPageInfo:
                 lastpage = int(i.text)
 
 print(lastpage)
-for i in range(1,lastpage):
+for i in range(1,lastpage+1):
         urlCurr = url + '/p' + str(i)
 
         try:
