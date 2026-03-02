@@ -37,3 +37,11 @@ python3 delta_update.py --db data/p24.sqlite --max-pages 5 --export data/delta_l
 ```
 
 > Ensure site terms/robots policies are respected before running automated collection.
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Field Mapping](docs/FIELDS.md)
+- [Setup & Usage](docs/SETUP_AND_USAGE.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Roadmap](docs/ROADMAP.md)
